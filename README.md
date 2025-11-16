@@ -1,11 +1,16 @@
 # Love Letter • 16 November 2025
 
-Digital love letter built with Vite and Tailwind CSS for Lia Nur Khasanah.
+**Untuk Lia Nur Khasanah**  
+Dari Zakaria, yang selalu jatuh cinta lagi setiap membaca ulang cerita kita.
 
-## Running the project
+- Lima bulan pertama terasa singkat, tapi cukup buat yakin kalau saling jaga, saling percaya, dan saling ngerti itu yang bikin kita bertahan.
+- Kita beda jalur, beda ambisi, tapi arah kita sama: bikin orang tua bangga dan terus jalan berdua sampai ujung.
+- Aku pengen kamu tau kalau kekuranganmu bukan alasan untuk pergi, sama seperti kamu yang nerima semua kurangku tanpa syarat.
+- Semua prestasi kamu bikin aku bangga sekaligus semangat ngejar “lampu” versiku sendiri.
 
-1. Install dependencies with `npm install`.
-2. Start the development server with `npm run dev` (default port 3000).
-3. Build the production bundle with `npm run build`.
+Kalau suatu hari kamu ragu, buka halaman ini lagi. Ingat kalau ada Zakaria yang selalu nyimpen kata “selalu” buat Liaaa Cantikkk ♥️😙🥰
 
-Assets live in the `assets/` folder and Tailwind styles are in `src/index.css`.
+With love,  
+Zakaria MP
+
+❤ For Lia Cantikkk, 16 Nov 2025.
